@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReSocial - Agendar Nova Postagem</title>
+    <link rel="stylesheet" href="agendar.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="menu-icon">☰</div>
+        <div class="logo">ReSocial</div>
+        <img src="Imagens/Profile Image.png" alt="Perfil" class="profile-img">
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Page Title -->
+        <h1 class="page-title">Agendar Nova Postagem</h1>
+
+        <!-- Post Card -->
+        <div class="post-card">
+            <textarea class="post-textarea" placeholder="Escreva seu post aqui"></textarea>
+            <button class="attach-button">
+                <span class="attach-icon">📎</span>
+                <span>Anexar arquivo</span>
+            </button>
+        </div>
+
+        <!-- Social Networks -->
+        <div class="section-title">Escolha em quais rede sociais postar:</div>
+        <div class="social-networks">
+            <div class="social-icon" data-network="instagram">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg" alt="Instagram" class="icon-content">
+            </div>
+            <div class="social-icon" data-network="facebook">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/facebook.svg" alt="Facebook" class="icon-content">
+            </div>
+            <div class="social-icon" data-network="tiktok">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tiktok.svg" alt="TikTok" class="icon-content">
+            </div>
+            <div class="social-icon" data-network="twitter">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/x.svg" alt="X/Twitter" class="icon-content">
+            </div>
+            <div class="social-icon" data-network="snapchat">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/snapchat.svg" alt="Snapchat" class="icon-content">
+            </div>
+            <div class="social-icon" data-network="reddit">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/reddit.svg" alt="Reddit" class="icon-content">
+            </div>
+        </div>
+
+        <!-- Date and Time -->
+        <div class="datetime-section">
+            <div class="section-title">Data e horário da postagem:</div>
+            <div class="datetime-inputs">
+                <input type="text" class="date-input" value="26 de Junho, 2025" readonly>
+                <input type="text" class="time-input" value="18:30" readonly>
+            </div>
+        </div>
+
+        <!-- Navigation Button -->
+        <div class="navigation">
+            <a href="confirmar.html" class="advance-button">
+                Avançar
+                <span class="arrow-icon">→</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="agendar.js"></script>
+</body>
+</html>

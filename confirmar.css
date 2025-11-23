@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+}
+
+/* Header */
+.header {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu-icon {
+    font-size: 28px;
+    cursor: pointer;
+    color: #1d1d1f;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #7c4dff;
+    letter-spacing: -0.5px;
+}
+
+.profile-img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Container */
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px 15px;
+}
+
+/* Title */
+.page-title {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1d1d1f;
+}
+
+/* Image Card */
+.image-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.post-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Edit File Button */
+.edit-file-button {
+    background-color: #ffffff;
+    border: 3px solid #1d1d1f;
+    border-radius: 12px;
+    padding: 12px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto 35px auto;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.edit-file-button:hover {
+    background-color: #1d1d1f;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Section Title */
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #1d1d1f;
+    text-align: left;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Post Text Card */
+.post-text-card {
+    background-color: #d9d9d9;
+    border-radius: 12px;
+    padding: 20px 25px;
+    margin-bottom: 40px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1d1d1f;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Bottom Navigation */
+.bottom-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 20px;
+}
+
+.back-button {
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e0e0e0 0%, #c0c0c0 100%);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-decoration: none;
+}
+
+.back-button:hover {
+    transform: translateX(-3px);
+    background: linear-gradient(135deg, #d0d0d0 0%, #b0b0b0 100%);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.back-arrow {
+    width: 28px;
+    height: 28px;
+    color: #1d1d1f;
+}
+
+.confirm-button {
+    background: linear-gradient(135deg, #7c4dff 0%, #9c27b0 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 16px;
+    padding: 18px 50px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    flex-grow: 1;
+    box-shadow: 0 4px 15px rgba(124, 77, 255, 0.3);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.confirm-button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #8c5aff 0%, #ab47bc 100%);
+    box-shadow: 0 6px 20px rgba(124, 77, 255, 0.4);
+}
+
+.confirm-button:active {
+    transform: translateY(0);
+}
+
+/* Responsividade para telas pequenas */
+@media (max-width: 400px) {
+    .header {
+        padding: 12px 15px;
+    }
+    
+    .menu-icon {
+        font-size: 24px;
+    }
+    
+    .logo {
+        font-size: 24px;
+    }
+    
+    .profile-img {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .container {
+        padding: 15px 10px;
+    }
+    
+    .page-title {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    
+    .image-card {
+        padding: 15px;
+        max-width: 100%;
+    }
+    
+    .edit-file-button {
+        font-size: 14px;
+        padding: 8px 25px;
+    }
+    
+    .section-title {
+        font-size: 16px;
+        max-width: 100%;
+    }
+    
+    .post-text-card {
+        font-size: 14px;
+        padding: 15px 20px;
+        max-width: 100%;
+        margin-bottom: 35px;
+    }
+    
+    .bottom-navigation {
+        max-width: 100%;
+        gap: 15px;
+        margin-top: 40px;
+    }
+    
+    .back-button {
+        width: 55px;
+        height: 55px;
+    }
+    
+    .back-arrow {
+        width: 26px;
+        height: 26px;
+    }
+    
+    .confirm-button {
+        padding: 15px 35px;
+        font-size: 16px;
+    }
+}

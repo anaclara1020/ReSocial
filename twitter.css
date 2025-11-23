@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+
+.back-arrow {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.profile-img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+  margin-top: 80px;
+}
+
+/* Logo X/Twitter */
+.logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 70px; /* afasta logo do texto */
+}
+
+/* Texto principal: mais próximo da caixa */
+.text {
+  text-align: center;
+  font-size: 14px;
+  color: #0f1722;
+  margin-bottom: 28px; /* aproxima do formulário */
+  line-height: 1.5;
+}
+
+.form-box {
+  width: 90%;
+  border: 1px solid #e6ecf0;
+  border-radius: 10px;
+  padding: 22px;
+  background-color: #f8fafc;
+  box-shadow: 0 2px 6px rgba(16,24,40,0.04);
+}
+
+label {
+  font-size: 12px;
+  color: #556270;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 18px 0;
+  border: 1px solid #ccd6dd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+input:focus {
+  border-color: black; /* azul X */
+  box-shadow: 0 0 0 4px rgba(29,161,242,0.08);
+}
+
+input::placeholder {
+  color: #9aa8b2;
+}
+
+button {
+  width: 100%;
+  background-color: black; /* azul oficial */
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.18s, transform 0.08s;
+}
+
+button:hover {
+  background-color: black;
+  transform: translateY(-1px);
+}
+
+/* Responsividade simples */
+@media (max-width: 420px) {
+  .container { margin-top: 60px; }
+  .logo { width: 100px; margin-bottom: 54px; }
+  .form-box { padding: 18px; }
+}

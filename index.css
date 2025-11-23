@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'SF Pro', sans-serif;
+  background: linear-gradient(180deg, #3f00bb, #d3b1e8);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 110vh;
+  text-align: center;
+}
+
+.logo {
+  width: 280px;
+  margin-bottom: 20px;
+}
+
+.login-container {
+  max-width: 400px;
+  width: 100%;
+  padding: 20px;
+}
+
+.login-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  color: #000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.login-form input::placeholder {
+  color: #7a7a7a;
+}
+
+.btn-ok {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-ok:hover {
+  background: #5d2dd8;
+}
+
+.register-link {
+  margin-top: 15px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.register-link a {
+  color: #000;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.slogan {
+  font-size: 20px;
+  margin-bottom: 40px;
+  line-height: 1.4;
+  color: #000;
+}

@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    /* novo degradê com dois tons de roxo */
+    background: linear-gradient(180deg, #7C5CFF 0%, #7C69E9 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 724px;
+    min-height: 100vh;
+}
+
+.header {
+    padding: 40px 50px;
+    position: relative;
+}
+
+.home-icon {
+    position: absolute;
+    left: 50px;
+    top: 40px;
+    background: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.home-icon:hover {
+    transform: scale(1.05);
+}
+
+.home-icon i {
+    font-size: 32px;
+    color: #1a1a1a;
+}
+
+.title {
+    text-align: center;
+    color: black;
+    font-size: 48px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.profile-image {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 6px solid white;
+    margin-bottom: 30px;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-name {
+    color: black;
+    font-size: 42px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.edit-section {
+    background: white;
+    border-radius: 40px 40px 0 0;
+    padding: 50px 50px 80px;
+    margin-top: 40px;
+}
+
+.edit-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.edit-header h3 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.edit-button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+}
+
+.edit-button {
+    text-decoration: none;
+}
+
+
+.edit-button:hover i {
+    color: #7C69E9;
+}
+
+.form-group {
+    margin-bottom: 35px;
+}
+
+.form-group label {
+    display: block;
+    color: #757575;
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: 400;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 20px 24px;
+    font-size: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 16px;
+    background: white;
+    color: #1a1a1a;
+    font-weight: 400;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus {
+    border-color: #7C5CFF;
+    box-shadow: 0 0 0 2px rgba(124, 92, 255, 0.2);
+}
+
+.form-group input[readonly] {
+    background: #fafafa;
+    cursor: default;
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 100%;
+    }
+
+    .header {
+        padding: 30px 30px;
+    }
+
+    .home-icon {
+        left: 30px;
+        top: 30px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .home-icon i {
+        font-size: 26px;
+    }
+
+    .title {
+        font-size: 36px;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 220px;
+    }
+
+    .profile-name {
+        font-size: 32px;
+    }
+
+    .edit-section {
+        padding: 40px 30px 60px;
+    }
+
+    .edit-header h3 {
+        font-size: 28px;
+    }
+
+    .edit-button i {
+        font-size: 24px;
+    }
+
+    .form-group label {
+        font-size: 16px;
+    }
+
+    .form-group input {
+        font-size: 18px;
+        padding: 16px 20px;
+    }
+}
+
